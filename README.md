@@ -30,9 +30,3 @@ The README should clearly state:
 9. Keep the wording professional and suitable for a recruiter reviewing my GitHub portfolio.
 
 Do not make unsupported claims. Do not describe anything as production use unless the existing README explicitly says so.
-
-After editing:
-
-* Run `git status`
-* Show me the README diff with `git diff -- README.md`
-* Do not commit or push.
