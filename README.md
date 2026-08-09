@@ -22,4 +22,9 @@ sql dump file:
 - db_backup.sql file is a mysql dump file.we have to import this dump to mysql db server
 - > mysql -u <user_name> -p accounts < db_backup.sql
 
+# Documentation
+This repository is based on the original [vprofile-project](https://github.com/hkhcoder/vprofile-project)
+by hkhcoder. See [docs/](docs/README.md) for documentation of a personal AWS
+hands-on deployment of this application, built independently on top of the
+original project.
 
