@@ -10,13 +10,17 @@ Data JPA codebase, Vagrant boxes, Ansible playbooks, Jenkinsfile) is the origina
 [vprofile-project](https://github.com/hkhcoder/vprofile-project) by **hkhcoder**.
 None of that application code was authored by me.
 
-Everything under [`docs/aws/`](aws/README.md) documents **my own** AWS deployment
-of this application — the infrastructure, configuration, and architecture decisions
-I made while deploying it to AWS. It is a separate, additive body of work layered
-on top of the original project, not a claim of authorship over the app itself.
+Everything under [`docs/aws/`](aws/README.md) and [`docs/jenkins/`](jenkins/README.md)
+documents **my own** hands-on work — the infrastructure, configuration, and
+CI/CD pipeline decisions I made on top of this application. It is a separate,
+additive body of work layered on top of the original project, not a claim of
+authorship over the app itself or its existing `Jenkinsfile`.
 
 ## Contents
 
 - [AWS Deployment](aws/README.md) — overview, architecture, and per-service notes
   for my hands-on AWS implementation (EC2, ALB, Auto Scaling, RDS, Route 53, S3,
   CloudFront, CloudWatch, ElastiCache, Amazon MQ, Security Groups, HTTPS).
+- [Jenkins CI/CD](jenkins/README.md) — overview, pipeline architecture, and
+  per-tool notes for my hands-on Jenkins CI/CD implementation (Jenkins, GitHub,
+  GitHub Webhooks, Maven, SonarQube, Nexus, Slack).
